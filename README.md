@@ -131,6 +131,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0050-powx-n](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0371-sum-of-two-integers](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0371-sum-of-two-integers) |
@@ -148,6 +149,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0070-climbing-stairs](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0085-maximal-rectangle) |
+| [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0120-triangle](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -620,6 +622,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0100-same-tree) |
@@ -680,6 +683,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0100-same-tree) |
@@ -755,6 +759,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
