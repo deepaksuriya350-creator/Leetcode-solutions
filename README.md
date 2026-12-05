@@ -151,6 +151,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0070-climbing-stairs](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0085-maximal-rectangle) |
+| [0091-decode-ways](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -360,6 +361,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0049-group-anagrams](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0076-minimum-window-substring) |
+| [0091-decode-ways](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0127-word-ladder](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0127-word-ladder) |
