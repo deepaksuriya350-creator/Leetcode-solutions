@@ -119,6 +119,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0778-swim-in-rising-water](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1631-path-with-minimum-effort](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 ## Math
@@ -387,6 +388,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0647-palindromic-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0648-replace-words](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0648-replace-words) |
 | [0721-accounts-merge](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0721-accounts-merge) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 | [1143-longest-common-subsequence](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Database
@@ -420,6 +422,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0239-sliding-window-maximum](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0904-fruit-into-baskets) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -773,6 +776,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0572-subtree-of-another-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -844,16 +848,19 @@ Note: This is a personal learning project. The solutions are based on my underst
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 ## Shortest Path
 |  |
 | ------- |
@@ -899,4 +906,16 @@ Note: This is a personal learning project. The solutions are based on my underst
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Suffix Array
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+## Suffix Automaton
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+## Suffix Tree
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 <!---LeetCode Topics End-->
