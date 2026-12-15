@@ -155,6 +155,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0085-maximal-rectangle](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0091-decode-ways) |
+| [0095-unique-binary-search-trees-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -559,6 +560,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0089-gray-code](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0093-restore-ip-addresses) |
+| [0095-unique-binary-search-trees-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0212-word-search-ii) |
 | [0216-combination-sum-iii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0216-combination-sum-iii) |
@@ -641,6 +643,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
@@ -706,6 +709,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Binary Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
@@ -785,6 +789,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0099-recover-binary-search-tree) |
