@@ -91,6 +91,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0733-flood-fill](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0778-swim-in-rising-water) |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [0827-making-a-large-island](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0827-making-a-large-island) |
 | [0853-car-fleet](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
@@ -141,6 +142,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0168-excel-sheet-column-title](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0371-sum-of-two-integers](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -180,6 +182,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0647-palindromic-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [1143-longest-common-subsequence](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Hash Table
@@ -215,6 +218,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0621-task-scheduler](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0648-replace-words](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0648-replace-words) |
 | [0721-accounts-merge](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0721-accounts-merge) |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [0904-fruit-into-baskets](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1036-escape-a-large-maze](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1036-escape-a-large-maze) |
@@ -551,6 +555,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0287-find-the-duplicate-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Pigeonhole Principle
@@ -647,6 +652,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Bitmask
 |  |
 | ------- |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Tree
 |  |
@@ -936,4 +942,8 @@ Note: This is a personal learning project. The solutions are based on my underst
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+## Meet in the Middle
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 <!---LeetCode Topics End-->
