@@ -143,6 +143,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0371-sum-of-two-integers](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
+| [0920-number-of-music-playlists](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0920-number-of-music-playlists) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -183,6 +184,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
+| [0920-number-of-music-playlists](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0920-number-of-music-playlists) |
 | [1143-longest-common-subsequence](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Hash Table
@@ -918,6 +920,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0062-unique-paths) |
+| [0920-number-of-music-playlists](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0920-number-of-music-playlists) |
 ## Longest Common Subsequence
 |  |
 | ------- |
