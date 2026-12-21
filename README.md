@@ -404,6 +404,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 | [1143-longest-common-subsequence](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Database
 |  |
 | ------- |
@@ -542,6 +543,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0211-design-add-and-search-words-data-structure](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0212-word-search-ii) |
 | [0648-replace-words](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0648-replace-words) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -802,6 +804,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0187-repeated-dna-sequences](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
 | [0572-subtree-of-another-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -875,6 +878,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0187-repeated-dna-sequences) |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -937,14 +941,17 @@ Note: This is a personal learning project. The solutions are based on my underst
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Suffix Automaton
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Suffix Tree
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
+| [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
 ## Meet in the Middle
 |  |
 | ------- |
