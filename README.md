@@ -108,6 +108,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1584-min-cost-to-connect-all-points](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Binary Search
 |  |
@@ -412,6 +413,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [1143-longest-common-subsequence](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Database
 |  |
 | ------- |
@@ -553,6 +555,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0212-word-search-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0212-word-search-ii) |
 | [0648-replace-words](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0648-replace-words) |
 | [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -809,6 +812,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0214-shortest-palindrome) |
 | [0572-subtree-of-another-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Hash Function
 |  |
 | ------- |
@@ -817,6 +821,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0572-subtree-of-another-tree](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 | [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -892,6 +897,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0214-shortest-palindrome](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0214-shortest-palindrome) |
 | [1044-longest-duplicate-substring](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1044-longest-duplicate-substring) |
 | [1316-distinct-echo-substrings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1316-distinct-echo-substrings) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Z Algorithm
 |  |
 | ------- |
