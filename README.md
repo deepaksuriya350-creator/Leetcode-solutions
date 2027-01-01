@@ -31,6 +31,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0042-trapping-rain-water](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0054-spiral-matrix) |
@@ -137,6 +138,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0012-integer-to-roman](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0070-climbing-stairs) |
@@ -478,6 +480,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0064-minimum-path-sum) |
