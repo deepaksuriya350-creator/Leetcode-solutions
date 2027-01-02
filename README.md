@@ -147,6 +147,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0150-evaluate-reverse-polish-notation](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0371-sum-of-two-integers](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0464-can-i-win](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [0920-number-of-music-playlists](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0920-number-of-music-playlists) |
@@ -182,6 +183,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0338-counting-bits](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0464-can-i-win](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0518-coin-change-ii) |
@@ -541,6 +543,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | ------- |
 | [0070-climbing-stairs](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0139-word-break) |
+| [0464-can-i-win](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -574,6 +577,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 | [0287-find-the-duplicate-number](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0464-can-i-win](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0464-can-i-win) |
 | [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -673,6 +677,7 @@ Note: This is a personal learning project. The solutions are based on my underst
 ## Bitmask
 |  |
 | ------- |
+| [0464-can-i-win](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0464-can-i-win) |
 | [0805-split-array-with-same-average](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0805-split-array-with-same-average) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Tree
@@ -1007,4 +1012,8 @@ Note: This is a personal learning project. The solutions are based on my underst
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Game Theory
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/deepaksuriya350-creator/Leetcode-solutions/tree/master/0464-can-i-win) |
 <!---LeetCode Topics End-->
